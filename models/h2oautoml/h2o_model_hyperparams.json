@@ -1,0 +1,85 @@
+{
+    "model_id": "StackedEnsemble_BestOfFamily_7_AutoML_3_20260323_90708",
+    "training_frame": "AutoML_3_20260323_90708_training_Key_Frame__upload_993b9ee9961ccd017974b08ae7a24707.hex",
+    "response_column": "Sy",
+    "validation_frame": null,
+    "blending_frame": null,
+    "base_models": [
+        {
+            "__meta": {
+                "schema_version": 3,
+                "schema_name": "KeyV3",
+                "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_3_20260323_90708_model_232",
+            "type": "Key<Keyed>",
+            "URL": null
+        },
+        {
+            "__meta": {
+                "schema_version": 3,
+                "schema_name": "KeyV3",
+                "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_lr_annealing_selection_AutoML_3_20260323_90708_select_model",
+            "type": "Key<Keyed>",
+            "URL": null
+        },
+        {
+            "__meta": {
+                "schema_version": 3,
+                "schema_name": "KeyV3",
+                "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_3_20260323_90708_model_2",
+            "type": "Key<Keyed>",
+            "URL": null
+        },
+        {
+            "__meta": {
+                "schema_version": 3,
+                "schema_name": "KeyV3",
+                "schema_type": "Key<Keyed>"
+            },
+            "name": "GLM_1_AutoML_3_20260323_90708",
+            "type": "Key<Keyed>",
+            "URL": null
+        },
+        {
+            "__meta": {
+                "schema_version": 3,
+                "schema_name": "KeyV3",
+                "schema_type": "Key<Keyed>"
+            },
+            "name": "XRT_1_AutoML_3_20260323_90708",
+            "type": "Key<Keyed>",
+            "URL": null
+        },
+        {
+            "__meta": {
+                "schema_version": 3,
+                "schema_name": "KeyV3",
+                "schema_type": "Key<Keyed>"
+            },
+            "name": "DRF_1_AutoML_3_20260323_90708",
+            "type": "Key<Keyed>",
+            "URL": null
+        }
+    ],
+    "metalearner_algorithm": "glm",
+    "metalearner_nfolds": 10,
+    "metalearner_fold_assignment": null,
+    "metalearner_fold_column": null,
+    "metalearner_params": "",
+    "metalearner_transform": "NONE",
+    "max_runtime_secs": 72.0775,
+    "weights_column": null,
+    "offset_column": null,
+    "custom_metric_func": null,
+    "seed": 66,
+    "score_training_samples": 10000,
+    "keep_levelone_frame": true,
+    "export_checkpoints_dir": null,
+    "auc_type": "AUTO",
+    "gainslift_bins": -1
+}
